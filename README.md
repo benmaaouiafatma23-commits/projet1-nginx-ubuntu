@@ -2,7 +2,7 @@
 
 ## Description
 Déploiement d'un serveur web statique Nginx sur Ubuntu Server 22.04 LTS
-dans un environnement virtualisé VirtualBox — Projet de stage ISI Kef.
+dans un environnement virtualisé VirtualBox .
 
 ## Objectifs
 - Installer et configurer un serveur web Nginx
