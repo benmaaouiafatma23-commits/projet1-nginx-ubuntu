@@ -116,5 +116,5 @@ hostname -I
 
 ## Auteure
 
-**Fatma Benmaaouia** – étudiante en ingénierie informatique (Systèmes et Réseaux), ISI Kef, Université de Jendouba
+**Fatma Benmaaouia** – étudiante en ingénierie de systèmes informatiques(Systèmes et Réseaux), ISI Kef, Université de Jendouba
 GitHub : [benmaaouiafatma23-commits](https://github.com/benmaaouiafatma23-commits)
